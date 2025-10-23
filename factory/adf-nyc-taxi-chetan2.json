@@ -1,0 +1,9 @@
+{
+	"name": "adf-nyc-taxi-chetan2",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "468feff8-0bb4-467a-9c89-09e38e4cf65f",
+		"tenantId": "3d1558c0-bef2-4efb-ac1a-c968be2eb8b6"
+	}
+}
